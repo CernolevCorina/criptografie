@@ -1,0 +1,24 @@
+body {
+    background: azure;
+}
+
+.title {
+    color: coral;
+    text-align: center;
+}
+
+.algorithms-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.subtitle {
+    color: darkslateblue;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
